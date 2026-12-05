@@ -1,0 +1,27 @@
+{
+  "password": "",
+  "frame_interval_sec": 3.0,
+  "thumbnail_size": 300,
+  "max_workers": 2,
+  "batch_size": 32,
+  "auto_scan_on_startup": false,
+  "backup_policy": "tiered",
+  "backup_keep_daily": 7,
+  "backup_keep_weekly": 4,
+  "personal_lan_visible": false,
+  "warm_on_start": true,
+  "centroid_sample_limit": 12,
+  "insightface": {
+    "enabled": true,
+    "model_name": "buffalo_l",
+    "det_size": [640, 640],
+    "providers": ["CUDAExecutionProvider", "CPUExecutionProvider"],
+    "allowed_modules": ["detection", "recognition"]
+  },
+  "clustering": {
+    "backend": "auto",
+    "dbscan_eps": 0.38,
+    "min_samples": 2,
+    "named_match_similarity": 0.62
+  }
+}

@@ -1,0 +1,10 @@
+# Core runtime — enough to boot the web UI, scan folders and browse media.
+# Heavy face-recognition packages live in requirements-face.txt.
+fastapi>=0.115
+uvicorn>=0.30
+numpy>=1.26
+pillow>=10.0
+opencv-python-headless>=4.8
+scikit-learn>=1.5
+pillow-heif>=0.16
+joblib>=1.3

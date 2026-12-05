@@ -1,0 +1,14 @@
+# InsightFace face stack (CPU inference).
+# GPU users: run setup-gpu.bat instead, which installs onnxruntime-gpu and
+# skips insightface's own onnxruntime dependency so the two do not fight.
+-r requirements.txt
+
+insightface>=0.7.3
+onnxruntime>=1.17
+onnx>=1.15
+scikit-image>=0.22
+requests>=2.31
+tqdm>=4.66
+easydict>=1.10
+prettytable>=3.9
+matplotlib>=3.8

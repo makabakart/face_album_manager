@@ -1,0 +1,43 @@
+name: Feature request
+description: Suggest an idea for this project
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        FaceAlbumManager stays offline and single-user by design. Features that
+        require uploading media or a hosted service are out of scope.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What are you trying to do that is hard or impossible today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: How would you like it to work? UI sketch, API shape or CLI flag.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Scanning / media libraries
+        - Face detection / embeddings
+        - Clustering / person management
+        - Review workflow
+        - Model training / evaluation
+        - Backups / diagnostics
+        - UI / UX
+        - Documentation
+        - Other
+    validations:
+      required: true
